@@ -38,11 +38,11 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { 
-  Search, 
-  Plus, 
-  Edit2, 
-  Trash2, 
+import {
+  Search,
+  Plus,
+  Edit2,
+  Trash2,
   Users,
   X,
   AlertCircle
@@ -337,6 +337,7 @@ const Members = () => {
                 <TableHead className="hidden sm:table-cell">Gender</TableHead>
                 <TableHead>Status</TableHead>
                 <TableHead className="hidden md:table-cell">Zone</TableHead>
+                <TableHead className="hidden lg:table-cell">Address</TableHead>
                 <TableHead className="hidden md:table-cell">Group</TableHead>
                 <TableHead className="hidden lg:table-cell">Phone</TableHead>
                 <TableHead className="text-right">Actions</TableHead>
@@ -357,6 +358,14 @@ const Members = () => {
                   </TableCell>
                   <TableCell className="hidden md:table-cell">
                     <span className="zone-badge">{member.zone}</span>
+                  </TableCell>
+                  <TableCell className="hidden lg:table-cell">
+                    <span
+                      className="text-sm text-slate-600 block max-w-[200px] truncate"
+                      title={member.address || ""}
+                    >
+                      {member.address || "—"}
+                    </span>
                   </TableCell>
                   <TableCell className="hidden md:table-cell">
                     <span className="text-sm text-slate-600">{member.group || "—"}</span>
